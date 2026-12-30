@@ -1,0 +1,7 @@
+{
+  "micro_batch_size": 2,
+  "replicas": 4,
+  "accumulation": 8,
+  "sequence_length": 1024,
+  "updates": 100
+}
